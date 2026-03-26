@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const API = 'http://localhost:3001';
+const API = import.meta.env.VITE_API_URL;
 
 // onConnexion(token) est appelé par App.jsx pour stocker le token
 export default function LoginForm({ onConnexion }) {

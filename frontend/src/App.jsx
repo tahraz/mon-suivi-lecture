@@ -3,7 +3,7 @@ import BookList from './components/BookList';
 import BookForm from './components/BookForm';
 import LoginForm from './components/LoginForm';
 
-const API = 'http://localhost:3001';
+const API = import.meta.env.VITE_API_URL;
 
 export default function App() {
   // token === null signifie que l'utilisateur n'est pas connecté
