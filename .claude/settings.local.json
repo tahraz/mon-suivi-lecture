@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(///wsl.localhost/Ubuntu/home/best/projects/mon-suivi-lecture/**)",
+      "Bash(npm install:*)",
+      "Bash(wsl:*)"
+    ]
+  }
+}

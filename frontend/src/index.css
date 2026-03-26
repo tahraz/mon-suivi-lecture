@@ -1,0 +1,235 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 8px;
+}
+
+/* Formulaire d'ajout */
+#form-ajout {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+#form-ajout input,
+#form-ajout select {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  flex: 1;
+  min-width: 120px;
+}
+
+#form-ajout button {
+  padding: 8px 16px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+#form-ajout button:hover {
+  background-color: #555;
+}
+
+/* Liste de livres */
+.livre-liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.livre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.livre-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.titre {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.auteur {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.livre-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Badges statut */
+.statut {
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.lu {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.en-cours {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.a-lire {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Bouton supprimer */
+.btn-supprimer {
+  padding: 4px 10px;
+  background-color: transparent;
+  color: #c0392b;
+  border: 1px solid #c0392b;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.btn-supprimer:hover {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+.vide {
+  color: #999;
+  font-style: italic;
+}
+
+/* --- Formulaire de connexion / inscription --- */
+
+.login-container {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 32px;
+  margin-top: 40px;
+}
+
+/* Onglets */
+.onglets {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #ddd;
+}
+
+.onglet {
+  padding: 8px 20px;
+  background: transparent;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: #999;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.onglet.actif {
+  color: #333;
+  font-weight: bold;
+  border-bottom: 2px solid #333;
+}
+
+/* Champs du formulaire login */
+#form-login {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#form-login input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+#form-login button[type="submit"] {
+  padding: 10px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+#form-login button[type="submit"]:hover {
+  background-color: #555;
+}
+
+/* Message d'erreur */
+.erreur {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* En-tête avec titre + bouton déconnexion */
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+.entete h1 {
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+.btn-deconnexion {
+  padding: 6px 14px;
+  background: transparent;
+  color: #999;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn-deconnexion:hover {
+  border-color: #c0392b;
+  color: #c0392b;
+}
